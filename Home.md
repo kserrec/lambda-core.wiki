@@ -13,6 +13,8 @@ The following languages have implementations of the core lambda calculus (boolea
 | Racket     | Complete  |
 | Clojure    | Complete  |
 | Ruby       | Complete  |
+| OCaml      | Complete  |
+| Elixir     | Complete  |
 
 ## How to Contribute
 1. Pick a language that’s missing.  
