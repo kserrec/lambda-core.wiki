@@ -17,6 +17,7 @@ The following languages have implementations of the core lambda calculus (boolea
 | Elixir     | Complete  |
 | Python     | Complete  |
 | C++        | Complete  |
+| Go         | Complete  |
 
 ## How to Contribute
 1. Pick a language that’s missing.  
