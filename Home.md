@@ -7,17 +7,19 @@ Welcome to the Lambda-Core wiki! This serves as a quick reference for project pr
 ## Progress & Status
 The following languages have implementations of the core lambda calculus (booleans and Church numerals):
 
-| Language   | Status    |
-|------------|----------|
-| JavaScript | Complete  |
-| Racket     | Complete  |
-| Clojure    | Complete  |
-| Ruby       | Complete  |
-| OCaml      | Complete  |
-| Elixir     | Complete  |
-| Python     | Complete  |
-| C++        | Complete  |
-| Go         | Complete  |
+| Language    | Status    |
+|-------------|----------|
+| JavaScript  | Complete  |
+| Racket      | Complete  |
+| Clojure     | Complete  |
+| Ruby        | Complete  |
+| OCaml       | Complete  |
+| Elixir      | Complete  |
+| Python      | Complete  |
+| C++         | Complete  |
+| Go          | Complete  |
+| Language 84 | Complete  |
+| Haskell     | Complete  |
 
 ## How to Contribute
 1. Pick a language that’s missing.  
