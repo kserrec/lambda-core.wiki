@@ -8,7 +8,7 @@ Welcome to the Lambda-Core wiki! This serves as a quick reference for project pr
 The following languages have implementations of the core lambda calculus (booleans and Church numerals):
 
 | Language    | Status    |
-|-------------|----------|
+|-------------|-----------|
 | JavaScript  | Complete  |
 | Racket      | Complete  |
 | Clojure     | Complete  |
@@ -20,6 +20,7 @@ The following languages have implementations of the core lambda calculus (boolea
 | Go          | Complete  |
 | Language 84 | Complete  |
 | Haskell     | Complete  |
+| C           | Complete  |
 
 ## How to Contribute
 1. Pick a language that’s missing.  
