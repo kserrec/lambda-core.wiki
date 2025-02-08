@@ -24,8 +24,8 @@ The following languages have implementations of the core lambda calculus (boolea
 | TypeScript  | Complete  |
 | Lua         | Complete  |
 | Bruijn      | Complete  |
+| Kotlin      | Complete  |
 | Java        | In Progress - Needs Help! |
-| Kotlin      | Needs Review |
 | F#          | Needs Review |
 | ArkScript   | Needs Review |
 
