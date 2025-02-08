@@ -7,27 +7,27 @@ Welcome to the Lambda-Core wiki! This serves as a quick reference for project pr
 ## Progress & Status
 The following languages have implementations of the core lambda calculus (booleans and Church numerals):
 
-| Language    | Status    |
-|-------------|-----------|
-| JavaScript  | Complete  |
-| Racket      | Complete  |
-| Clojure     | Complete  |
-| Ruby        | Complete  |
-| OCaml       | Complete  |
-| Elixir      | Complete  |
-| Python      | Complete  |
-| C++         | Complete  |
-| Go          | Complete  |
-| Language 84 | Complete  |
-| Haskell     | Complete  |
-| C           | Complete  |
-| TypeScript  | Complete  |
-| Lua         | Complete  |
-| Bruijn      | Complete  |
-| Kotlin      | Complete  |
-| F#          | Complete  |
-| ArkScript   | Complete  |
-| Java        | In Progress - Needs Help! |
+| Complete    | In Progress | Needs Review |
+|-------------|-------------|--------------|
+| ArkScript   | Java (needs your help!) |  |
+| Bruijn      |
+| C           |
+| C++         |
+| Clojure     |
+| Elixir      |
+| F#          |
+| Go          |
+| Haskell     |
+| JavaScript  |
+| Kotlin      |
+| Language 84 |
+| Lua         |
+| OCaml       |
+| Python      |
+| Racket      |
+| Ruby        |
+| TypeScript  |
+
 
 
 ## How to Contribute
