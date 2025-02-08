@@ -7,9 +7,9 @@ Welcome to the Lambda-Core wiki! This serves as a quick reference for project pr
 ## Progress & Status
 The following languages have implementations of the core lambda calculus (booleans and Church numerals):
 
-| Complete    | In Progress |           Needs Review |
-|-------------|-------------|------------------------|
-| ArkScript   | Java (needs your help!) |            |
+| Complete    | In Progress |                       Needs Review |
+|-------------|-------------|------------------------------------|
+| ArkScript   | Java (needs your help!) |                        |
 | Bruijn      |
 | C           |
 | C++         |
