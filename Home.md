@@ -23,6 +23,7 @@ The following languages have implementations of the core lambda calculus (boolea
 | Language 84 |
 | Lua         |
 | OCaml       |
+| Perl        |
 | Python      |
 | Racket      |
 | Ruby        |
