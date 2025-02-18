@@ -9,7 +9,7 @@ The following languages have implementations of the core lambda calculus (boolea
 
 | Complete    | In Progress |                       Needs Review |
 |-------------|-------------|------------------------------------|
-| ArkScript   | Java (needs your help!) |         FatScript               |
+| ArkScript   | Java (needs your help!) |                      |
 | Bruijn      |
 | C           |
 | C++         |
@@ -28,6 +28,7 @@ The following languages have implementations of the core lambda calculus (boolea
 | Racket      |
 | Ruby        |
 | TypeScript  |
+|  FatScript  |
 
 
 
